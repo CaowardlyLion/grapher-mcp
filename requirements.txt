@@ -1,0 +1,18 @@
+# Notebook
+ipykernel
+
+# Data Processing
+matplotlib
+numpy
+pydantic
+scipy
+
+# Progress Bar
+tqdm
+
+# Formatting
+pre-commit
+black
+black[jupyter]
+isort
+mypy

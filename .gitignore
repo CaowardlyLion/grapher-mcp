@@ -1,0 +1,13 @@
+# Ignore venv
+*venv/
+
+# Ignore compiled Python files
+build/
+dist/
+__pycache__/
+perda.egg-info/
+*.pyc
+*.pyo
+
+# Ignore test
+notebooks/tests/
